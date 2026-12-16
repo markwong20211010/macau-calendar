@@ -1,56 +1,50 @@
 {
  "current": {
-  "glyph": "⛅",
-  "humidity": 77,
-  "temp": 20,
-  "text": "多雲",
-  "wind": "風速 15.2 km/h"
+  "glyph": "☂",
+  "humidity": 78,
+  "temp": 19,
+  "text": "微雨",
+  "wind": "風速 15.0 km/h"
  },
  "days": [
   {
-   "code": 0,
-   "d": "2026-12-14",
-   "tmax": 23,
-   "tmin": 17
-  },
-  {
-   "code": 3,
+   "code": 51,
    "d": "2026-12-15",
-   "tmax": 22,
+   "tmax": 21,
    "tmin": 16
   },
   {
-   "code": 51,
+   "code": 53,
    "d": "2026-12-16",
    "tmax": 20,
    "tmin": 15
   },
   {
-   "code": 53,
+   "code": 51,
    "d": "2026-12-17",
-   "tmax": 18,
-   "tmin": 14
+   "tmax": 19,
+   "tmin": 15
   },
   {
-   "code": 80,
+   "code": 51,
    "d": "2026-12-18",
    "tmax": 22,
-   "tmin": 17
+   "tmin": 16
   },
   {
-   "code": 81,
+   "code": 53,
    "d": "2026-12-19",
    "tmax": 21,
    "tmin": 10
   },
   {
-   "code": 3,
+   "code": 51,
    "d": "2026-12-20",
-   "tmax": 16,
+   "tmax": 15,
    "tmin": 8
   },
   {
-   "code": 0,
+   "code": 1,
    "d": "2026-12-21",
    "tmax": 15,
    "tmin": 8
@@ -65,53 +59,59 @@
    "code": 3,
    "d": "2026-12-23",
    "tmax": 20,
-   "tmin": 15
+   "tmin": 16
   },
   {
-   "code": 3,
+   "code": 55,
    "d": "2026-12-24",
-   "tmax": 20,
-   "tmin": 14
+   "tmax": 21,
+   "tmin": 16
   },
   {
-   "code": 2,
+   "code": 55,
    "d": "2026-12-25",
-   "tmax": 20,
-   "tmin": 14
+   "tmax": 19,
+   "tmin": 15
   },
   {
    "code": 3,
    "d": "2026-12-26",
-   "tmax": 21,
-   "tmin": 15
+   "tmax": 19,
+   "tmin": 14
   },
   {
-   "code": 45,
+   "code": 3,
    "d": "2026-12-27",
-   "tmax": 22,
+   "tmax": 20,
    "tmin": 15
   },
   {
    "code": 3,
    "d": "2026-12-28",
-   "tmax": 24,
-   "tmin": 18
+   "tmax": 17,
+   "tmin": 10
   },
   {
-   "code": 51,
+   "code": 0,
    "d": "2026-12-29",
-   "tmax": 22,
-   "tmin": 19
+   "tmax": 15,
+   "tmin": 8
   },
   {
-   "code": 51,
+   "code": 0,
    "d": "2026-12-30",
-   "tmax": 20,
-   "tmin": 16
+   "tmax": 16,
+   "tmin": 7
+  },
+  {
+   "code": 3,
+   "d": "2026-12-31",
+   "tmax": 19,
+   "tmin": 13
   }
  ],
  "place": "澳門",
  "source": "Open-Meteo · GitHub Action",
- "stamp": "2026-12-15 19:57 HKT",
- "updated": "2026-12-15T19:57:07+08:00"
+ "stamp": "2026-12-16 13:51 HKT",
+ "updated": "2026-12-16T13:51:07+08:00"
 }
