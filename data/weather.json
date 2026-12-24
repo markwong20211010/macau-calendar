@@ -1,22 +1,16 @@
 {
  "current": {
-  "glyph": "⛅",
-  "humidity": 81,
-  "temp": 20,
-  "text": "多雲",
-  "wind": "風速 5.0 km/h"
+  "glyph": "☂",
+  "humidity": 95,
+  "temp": 16,
+  "text": "微雨",
+  "wind": "風速 17.1 km/h"
  },
  "days": [
   {
-   "code": 3,
-   "d": "2026-12-23",
-   "tmax": 22,
-   "tmin": 13
-  },
-  {
    "code": 53,
    "d": "2026-12-24",
-   "tmax": 23,
+   "tmax": 24,
    "tmin": 16
   },
   {
@@ -35,7 +29,7 @@
    "code": 0,
    "d": "2026-12-27",
    "tmax": 14,
-   "tmin": 7
+   "tmin": 6
   },
   {
    "code": 3,
@@ -46,8 +40,8 @@
   {
    "code": 51,
    "d": "2026-12-29",
-   "tmax": 17,
-   "tmin": 13
+   "tmax": 19,
+   "tmin": 14
   },
   {
    "code": 51,
@@ -112,6 +106,6 @@
  ],
  "place": "澳門",
  "source": "Open-Meteo · GitHub Action",
- "stamp": "2026-12-24 18:04 HKT",
- "updated": "2026-12-24T18:04:37+08:00"
+ "stamp": "2026-12-25 02:37 HKT",
+ "updated": "2026-12-25T02:37:54+08:00"
 }
