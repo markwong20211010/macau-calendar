@@ -1,10 +1,10 @@
 {
  "current": {
   "glyph": "⛅",
-  "humidity": 50,
-  "temp": 16,
+  "humidity": 56,
+  "temp": 12,
   "text": "多雲",
-  "wind": "風速 16.4 km/h"
+  "wind": "風速 14.6 km/h"
  },
  "days": [
   {
@@ -16,44 +16,44 @@
   {
    "code": 3,
    "d": "2027-01-02",
-   "tmax": 17,
+   "tmax": 16,
    "tmin": 12
   },
   {
-   "code": 3,
+   "code": 2,
    "d": "2027-01-03",
-   "tmax": 17,
+   "tmax": 18,
    "tmin": 11
   },
   {
    "code": 1,
    "d": "2027-01-04",
    "tmax": 20,
-   "tmin": 11
+   "tmin": 13
   },
   {
-   "code": 1,
+   "code": 3,
    "d": "2027-01-05",
    "tmax": 20,
    "tmin": 13
   },
   {
-   "code": 1,
+   "code": 3,
    "d": "2027-01-06",
    "tmax": 18,
-   "tmin": 11
+   "tmin": 12
   },
   {
    "code": 3,
    "d": "2027-01-07",
-   "tmax": 15,
-   "tmin": 9
+   "tmax": 16,
+   "tmin": 10
   },
   {
    "code": 3,
    "d": "2027-01-08",
    "tmax": 15,
-   "tmin": 7
+   "tmin": 8
   },
   {
    "code": 3,
@@ -62,56 +62,56 @@
    "tmin": 13
   },
   {
-   "code": 3,
+   "code": 51,
    "d": "2027-01-10",
-   "tmax": 21,
-   "tmin": 16
+   "tmax": 20,
+   "tmin": 17
   },
   {
    "code": 51,
    "d": "2027-01-11",
-   "tmax": 21,
-   "tmin": 16
+   "tmax": 22,
+   "tmin": 18
   },
   {
-   "code": 51,
+   "code": 3,
    "d": "2027-01-12",
-   "tmax": 21,
-   "tmin": 14
+   "tmax": 23,
+   "tmin": 19
   },
   {
    "code": 3,
    "d": "2027-01-13",
-   "tmax": 19,
-   "tmin": 13
+   "tmax": 22,
+   "tmin": 20
   },
   {
-   "code": 3,
+   "code": 51,
    "d": "2027-01-14",
-   "tmax": 20,
-   "tmin": 15
+   "tmax": 23,
+   "tmin": 20
   },
   {
    "code": 51,
    "d": "2027-01-15",
-   "tmax": 21,
-   "tmin": 18
+   "tmax": 24,
+   "tmin": 20
   },
   {
-   "code": 53,
+   "code": 51,
    "d": "2027-01-16",
-   "tmax": 20,
-   "tmin": 16
+   "tmax": 21,
+   "tmin": 19
   },
   {
    "code": 53,
    "d": "2027-01-17",
-   "tmax": 21,
-   "tmin": 19
+   "tmax": 20,
+   "tmin": 14
   }
  ],
  "place": "澳門",
  "source": "Open-Meteo · GitHub Action",
- "stamp": "2027-01-02 13:51 HKT",
- "updated": "2027-01-02T13:51:13+08:00"
+ "stamp": "2027-01-02 21:28 HKT",
+ "updated": "2027-01-02T21:28:41+08:00"
 }
